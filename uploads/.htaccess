@@ -1,0 +1,4 @@
+# Only images may be served from this folder
+<FilesMatch "\.(?i:php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
